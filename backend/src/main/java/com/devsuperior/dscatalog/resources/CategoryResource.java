@@ -27,7 +27,7 @@ public class CategoryResource {
     public ResponseEntity<Category> create(Long id, String name){
 
         categoryService.save(id, name);
-        return  ;
+        return  null;
 
    }
 }
